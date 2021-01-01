@@ -1,5 +1,3 @@
-# Coordosy
-
 Coordosy is a Client-Side Minecraft Modification, which is able to track another Player also using Coordosy.
 It sends data to an API-Server. There will be a Web interface where you can see your Position relative to other Players using this Mod.
 The Mod is currently not released, it's a Work in Progress.
