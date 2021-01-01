@@ -3,8 +3,8 @@ It sends data to an API-Server. There will be a Web interface where you can see 
 The Mod is currently not released, it's a Work in Progress.
 
 ##  Requirements
-* Minecraft: > 1.15
-* Forge: > 35
+* Minecraft: >= 1.15
+* Forge: >= 35
 
 ##  Installation
 Just Copy the Coordosy.jar in your .minecraft/mods Folder
@@ -18,11 +18,11 @@ You can change this Configuration, while Minecraft is running. The mod will regi
     [coordosy]
 	#General
 	[coordosy.general]
-		#Range: > 25
+		#Range: >= 25
 		boundingBoxExp = 50
 		apiEndpoint = "http://coordosy-api.ixtomix.codes/"
 		aggressiveMode = true
-		#Range: 100 > 10
+		#Range: 100 >= 10
 		rqTicks = 200000
 
 	#Multiplayer
