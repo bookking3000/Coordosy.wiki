@@ -1,8 +1,15 @@
-Coordosy is a Client-Side Minecraft Modification, which is able to track another Player also using Coordosy.
-It sends data to an API-Server. There will be a Web interface where you can see your Position relative to other Players using this Mod.
+Coordosy is a Client-Side Minecraft Modification, which is able to track other Players also using Coordosy.
 The Mod is currently not released, it's a Work in Progress.
 
-##  Requirements
+## Principe
+Coordosy has two Modes, the aggressive Mode, and the in-aggressive Mode. While in aggressive Mode Coordosy will scan for Player-Entitys around
+you on your Client, and send Data to the API. When in in-aggressive Mode it will only send your Data to the API. 
+
+A Web interface is provided, where you can see your Position relatively to other Players using the Mod and using the same GroupId. The Users are stored in Groups and only Users in the same Group (That means sharing the same GroupID) can see each other.
+
+When playing Multiplayer-Games, I'll recommend playing in in-aggressive Mode. When playing with a few friends, you can use aggressive Mode, after asking them, for Consent.
+
+## Requirements
 * Minecraft: >= 1.15
 * Forge: >= 35
 
